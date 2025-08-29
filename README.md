@@ -104,3 +104,4 @@ components/
 lib/
 └── supabase.ts           # Supabase client configuration
 ```
+# aifiesta
